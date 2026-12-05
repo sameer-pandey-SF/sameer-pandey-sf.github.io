@@ -1,9 +1,8 @@
-
      
 <h1 style="border-bottom: none;">SAMEER PANDEY</h1>
 <img src="https://sameer-pandey-sf.github.io/profile.png"
      alt="Sameer Pandey"
-     width="120"
+     width="160"
      align="right"
      style="border-radius:50%; object-fit:cover;">
 
