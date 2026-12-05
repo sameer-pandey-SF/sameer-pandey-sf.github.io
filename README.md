@@ -1,13 +1,11 @@
-<img src="./profile.png"
+
+     
+<h1 style="border-bottom: none;">SAMEER PANDEY</h1>
+<img src="https://sameer-pandey-sf.github.io/profile.png"
      alt="Sameer Pandey"
+     width="120"
      align="right"
-     style="width:150px;
-            height:150px;
-            object-fit:cover;
-            border-radius:50%;
-            border:4px solid #0176d3;
-            box-shadow:0 4px 12px rgba(0,0,0,0.15);">
-# SAMEER PANDEY
+     style="border-radius:50%; object-fit:cover;">
 
 **Salesforce Technical Lead**
 
