@@ -4,7 +4,7 @@
      alt="Sameer Pandey"
      width="160"
      align="right"
-     style="border-radius:50%; object-fit:cover;">
+     style="border-radius:30%; object-fit:cover;">
 
 **Salesforce Technical Lead**
 
