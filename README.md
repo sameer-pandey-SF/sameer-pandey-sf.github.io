@@ -1,9 +1,5 @@
-# sameer-pandey-sf.github.io
-Salesforce Technical Lead | Sr. Salesforce Developer | Solution Consultant
 
-# Sameer Pandey
-
-### Salesforce Technical Lead | 5x Salesforce Certified
+### Salesforce Technical Lead | Sr. Salesforce Developer | Solution Consultant | 5x Salesforce Certified
 
 [![GitHub](https://img.shields.io/badge/GitHub-sameer--pandey--SF-181717?style=for-the-badge&logo=github)](https://github.com/sameer-pandey-SF)
 
@@ -41,9 +37,9 @@ Salesforce Technical Lead with 7+ years of experience in enterprise application 
 
 - Salesforce Certified Platform Developer I
 - Salesforce Certified Platform Developer II
+- Salesforce Certified AI Specialist
 - Salesforce Certified Associate
 - Salesforce Certified AI Associate
-- Salesforce Certified AI Specialist
 
 ---
 
@@ -71,7 +67,7 @@ Salesforce Technical Lead with 7+ years of experience in enterprise application 
 
 ### Lightning Console
 
-**Creator & Developer | Chrome Extension | Under development and testing**
+**Creator & Developer | Chrome Extension**
 
 A browser-native Salesforce development IDE designed to simplify the developer experience.
 
@@ -83,19 +79,6 @@ A browser-native Salesforce development IDE designed to simplify the developer e
 
 **Technology:** JavaScript, HTML, CSS, Chrome Extension APIs, JSforce, Monaco Editor, Salesforce Tooling and Metadata APIs.
 
----
-
-## AppExchange Contributions
-
-Contributed to the development of Salesforce applications including:
-
-| Application |
-| --- |
-| Pin Tags |
-| Drag n Drop |
-| Multi Utility |
-| Opportunities Recur & Split |
-| Task and Notes |
 
 ## Professional Highlights
 
