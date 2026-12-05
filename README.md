@@ -1,4 +1,12 @@
-
+<img src="./profile.png"
+     alt="Sameer Pandey"
+     align="right"
+     style="width:150px;
+            height:150px;
+            object-fit:cover;
+            border-radius:50%;
+            border:4px solid #0176d3;
+            box-shadow:0 4px 12px rgba(0,0,0,0.15);">
 # SAMEER PANDEY
 
 **Salesforce Technical Lead**
